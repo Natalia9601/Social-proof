@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {
+      "name": "task-01",
+      "path": "../module-05/module-05/module-05-home-work-flexbox/task-01",
+    },
+    {
+      "name": "social-proof",
+      "path": ".",
+    },
+  ],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "task-01",
+  },
+}
